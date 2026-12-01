@@ -4,6 +4,8 @@ on:
   push:
     tags:
       - 'ps5-cheme-4660-5660-2026.*'
+      # Solution tags are published by hand, so they do not start the student release -
+      - '!ps5-cheme-4660-5660-2026.*-solution*'
 
 permissions:
   contents: write
